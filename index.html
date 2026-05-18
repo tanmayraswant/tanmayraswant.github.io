@@ -110,6 +110,74 @@ footer span{color:var(--accent)}
 
 .skills-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.5rem}
 .skill-pill{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:.3rem .75rem;border:1px solid var(--border);color:var(--muted)}
+
+@media (max-width: 768px) {
+  nav { padding: 1.2rem 1.5rem; }
+  .nav-links { gap: 1rem; }
+  .nav-links a { font-size: 9px; }
+
+  #hero { padding: 0 1.5rem; }
+  #hero > div[style*="grid"] {
+    display: flex !important;
+    flex-direction: column-reverse !important;
+    gap: 2rem !important;
+  }
+
+  .hero-name { font-size: 3.5rem; }
+  .hero-tagline { font-size: 1rem; }
+
+  #hero div[style*="340px"],
+  #hero div[style*="300px"],
+  #hero div[style*="380px"] {
+    width: 220px !important;
+    height: 220px !important;
+    margin: 0 auto !important;
+  }
+
+  #hero .hero-affiliations {
+    flex-wrap: wrap !important;
+    gap: 1rem !important;
+    margin-top: 2rem !important;
+  }
+
+  section { padding: 4rem 1.5rem; }
+
+  .about-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr !important;
+  }
+
+  .timeline-date {
+    text-align: left !important;
+    padding: 1rem 0 0 0 !important;
+  }
+
+  .timeline-content {
+    border-left: none !important;
+    padding-left: 0 !important;
+  }
+
+  .awards-grid,
+  .affil-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .contact-inner {
+    grid-template-columns: 1fr !important;
+  }
+
+  .resume-banner {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 1rem !important;
+  }
+
+  .hero-cta { flex-wrap: wrap; }
+}
+
 </style>
 </head>
 <body>
